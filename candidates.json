@@ -230,5 +230,35 @@
     "u": "https://www.petech.jp/c/category002/009510",
     "by": "Claude",
     "img": "https://petech.itembox.cloud/product/001/000000000135/000000000135-01.jpg?size=l&w=ODAw&t=20250910172549"
+  },
+  {
+    "c": "icu",
+    "m": "hongo",
+    "maker": "本郷いわしや",
+    "n": "ICUケージ:HGC-8404+ネブライザー扉(小型犬・猫)",
+    "s": "外寸 W630×H525×D565mm(内寸は幅・高さ-50mm)",
+    "x": "ステンレス入院ケージの扉をネブライザー扉(温湿度計・酸素口・ネブライザー口付き)に差し替えてICUにする組み合わせ。猫のCFCシルバー基準",
+    "u": "https://www.hongo-iwashiya.co.jp/cage/",
+    "by": "Claude"
+  },
+  {
+    "c": "icu",
+    "m": "hongo",
+    "maker": "本郷いわしや",
+    "n": "ICUケージ:HGC-8407+ネブライザー扉(横長・長方形)",
+    "s": "外寸 W840×H630×D705mm",
+    "x": "横長の長方形タイプ。小〜中型犬向け。ネブライザー扉に差し替えてICUに。猫のCFCゴールド基準",
+    "u": "https://www.hongo-iwashiya.co.jp/cage/",
+    "by": "Claude"
+  },
+  {
+    "c": "icu",
+    "m": "hongo",
+    "maker": "本郷いわしや",
+    "n": "ICUケージ:HGC-8410+ネブライザー扉(大きい横長)",
+    "s": "外寸 W1260×H840×D705mm(中仕切板付き)",
+    "x": "中〜大型犬も入る大きい横長。設置には前面込みで奥行740mm、搬入口750mmが必要",
+    "u": "https://www.hongo-iwashiya.co.jp/cage/",
+    "by": "Claude"
   }
 ]
