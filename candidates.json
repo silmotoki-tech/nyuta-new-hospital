@@ -926,5 +926,71 @@
   "u": "https://mono.ipros.com/product/detail/2000592438/",
   "by": "Claude",
   "img": "https://image.mono.ipros.com/public/product/image/081/2000592438/IPROS20665631851354467932.png"
+ },
+ {
+  "c": "used",
+  "cname": "中古機器の業者(動物病院向け)",
+  "m": "intermedical",
+  "maker": "インターメディカル",
+  "n": "動物病院関連機器(中古・新品)",
+  "s": "販売・買取 / 価格は会員登録後",
+  "x": "動物用の携帯X線・超音波・超音波手術器・Cアーム・無影灯などの中古を掲載。メーカー点検付きで納品",
+  "u": "https://www.intermedical.jp/products/?category=378",
+  "by": "Claude"
+ },
+ {
+  "c": "used",
+  "cname": "中古機器の業者(動物病院向け)",
+  "m": "japancare",
+  "maker": "ジャパンケア",
+  "n": "動物病院向け 中古医療機器",
+  "s": "販売・買取 / 全国対応 / 価格は会員のみ公開",
+  "x": "内視鏡・超音波など。動物病院向けの専用ページあり",
+  "u": "https://www.japancare.jp/?post_items-cat=animalveterinary",
+  "by": "Claude"
+ },
+ {
+  "c": "used",
+  "cname": "中古機器の業者(動物病院向け)",
+  "m": "bondjapan",
+  "maker": "ボンドジャパン",
+  "n": "中古医療機器(獣医科向け機器あり)",
+  "s": "販売・買取 / LINE無料査定",
+  "x": "超音波・内視鏡・CR/DR・レントゲンなど。動物用内視鏡の新品も扱う",
+  "u": "https://www.bond-japan.com/",
+  "by": "Claude"
+ },
+ {
+  "c": "used",
+  "cname": "中古機器の業者(動物病院向け)",
+  "m": "medicalspace",
+  "maker": "メディカルスペース",
+  "n": "動物病院向け 中古医療機器の販売・買取",
+  "s": "販売・買取",
+  "x": "動物病院専門の機器商社。内視鏡・レントゲン・ステンレスケージなどの中古も扱う",
+  "u": "https://medical-space.co.jp/service/",
+  "by": "Claude"
+ },
+ {
+  "c": "used",
+  "cname": "中古機器の業者(動物病院向け)",
+  "m": "mandt",
+  "maker": "M&T(エムアンドティー)",
+  "n": "動物病院の機器の中古買取",
+  "s": "買取(訪問査定・無料)",
+  "x": "動物病院専門の業者。今の病院から出る機器を売るときの候補",
+  "u": "https://www.mandt-net.com/second-hand-purchase/",
+  "by": "Claude"
+ },
+ {
+  "c": "used",
+  "cname": "中古機器の業者(動物病院向け)",
+  "m": "totalmed",
+  "maker": "トータルメディケーション",
+  "n": "【動物病院】医療機器販売(中古品)",
+  "s": "販売・買取 / 開業・閉院相談",
+  "x": "動物病院向けの中古機器の販売ページ",
+  "u": "http://www.totalmedication.jp/16136414407262",
+  "by": "Claude"
  }
 ]
