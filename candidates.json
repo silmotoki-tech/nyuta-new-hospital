@@ -1,1 +1,112 @@
-[]
+[
+  {
+    "c": "trim",
+    "cname": "トリミング台",
+    "m": "dream",
+    "maker": "ドリーム産業",
+    "n": "油圧式テーブル ラウンドボーン ムーブ(丸型)",
+    "s": "天板φ600 / H800〜970mm / 約26.3kg",
+    "x": "小・中型犬。天板とアームが両方360°回る。フットレバーで昇降。税込173,910円(DMS)",
+    "u": "https://www.petsdms.com/view/item/000000000856",
+    "by": "Claude"
+  },
+  {
+    "c": "trim",
+    "cname": "トリミング台",
+    "m": "dream",
+    "maker": "ドリーム産業",
+    "n": "油圧式テーブル ウッディーボーン(角型)",
+    "s": "W770×D450 / H810〜990mm / 約26kg",
+    "x": "小・中型犬。角型の定番。固定式アーム。税込158,532円",
+    "u": "https://item.rakuten.co.jp/petsdms/10000255/",
+    "by": "Claude"
+  },
+  {
+    "c": "trim",
+    "cname": "トリミング台",
+    "m": "dream",
+    "maker": "ドリーム産業",
+    "n": "固定式テーブル シンプルムーブ(丸型)",
+    "s": "丸型・高さ固定(寸法は要確認)",
+    "x": "昇降なしで安価(税込103,400円)。可動式アーム。トリミング台を複数そろえる時の2台目以降に",
+    "u": "https://www.rakuten.co.jp/petsdms/",
+    "by": "Claude"
+  },
+  {
+    "c": "trim",
+    "cname": "トリミング台",
+    "m": "dream",
+    "maker": "ドリーム産業",
+    "n": "油圧式テーブル B・Bキューブ(大型犬用)",
+    "s": "大型犬用(寸法は要確認)",
+    "x": "大型犬向けの大きい天板。広いトリミング室に1台あると便利",
+    "u": "https://www.rakuten.co.jp/petsdms/",
+    "by": "Claude"
+  },
+  {
+    "c": "trim",
+    "cname": "トリミング台",
+    "m": "hedys",
+    "maker": "HEDYS GROOMING",
+    "n": "電動式テーブル HGR-550(丸天板・小型犬用)",
+    "s": "丸天板(径は要確認)",
+    "x": "電動昇降。小型犬用の丸。税込194,755円",
+    "u": "https://www.rakuten.co.jp/petsdms/",
+    "by": "Claude"
+  },
+  {
+    "c": "trim",
+    "cname": "トリミング台",
+    "m": "hedys",
+    "maker": "HEDYS GROOMING",
+    "n": "電動式テーブル HGR-600(角天板・小型犬用)",
+    "s": "角天板(寸法は要確認)",
+    "x": "電動昇降。小型犬用の角。税込194,755円",
+    "u": "https://www.rakuten.co.jp/petsdms/",
+    "by": "Claude"
+  },
+  {
+    "c": "trim",
+    "cname": "トリミング台",
+    "m": "hedys",
+    "maker": "HEDYS GROOMING",
+    "n": "電動式テーブル HGR-700(丸天板・中型犬用)",
+    "s": "天板φ700 / H700〜1,100mm / 約27kg",
+    "x": "電動昇降(台湾TIMOTION製の昇降部)。昇降幅が大きく、低くして乗せて高くして作業できる。税込220,330円",
+    "u": "https://item.rakuten.co.jp/petsdms/10002586/",
+    "by": "Claude"
+  },
+  {
+    "c": "trim",
+    "cname": "トリミング台",
+    "m": "hedys",
+    "maker": "HEDYS GROOMING",
+    "n": "電動式テーブル HGR-800(角天板・中型犬用)",
+    "s": "角天板(寸法は要確認)",
+    "x": "電動昇降。中型犬用の角",
+    "u": "https://www.rakuten.co.jp/petsdms/",
+    "by": "Claude"
+  },
+  {
+    "c": "trim",
+    "cname": "トリミング台",
+    "m": "petech",
+    "maker": "ペテック",
+    "n": "アプロ丸型720 油圧式トリミングテーブル",
+    "s": "丸型(720の天板と思われる・要確認)",
+    "x": "国産メーカー(新潟)の丸型油圧。受注生産。税込149,600円前後",
+    "u": "https://www.rakuten.co.jp/petech/",
+    "by": "Claude"
+  },
+  {
+    "c": "trim",
+    "cname": "トリミング台",
+    "m": "midmark",
+    "maker": "Midmark(米国)",
+    "n": "Big Top Grooming Table(大型)",
+    "s": "天板 約1,220×660mm(48×26インチ)",
+    "x": "海外の大型犬向け。電動・油圧を選べる。国内で買えるかは要確認(参考)",
+    "u": "https://www.midmark.com/animal-health/products/tables/big-top-grooming-table",
+    "by": "Claude"
+  }
+]
