@@ -83,7 +83,7 @@ const $=id=>document.getElementById(id);
 $("cats").innerHTML=[["all","すべて"],...C.map(c=>[c[0],c[1]])].map(c=>`<button data-c="${c[0]}">${esc(c[1])}</button>`).join("");
 $("mks").innerHTML=[["all","全メーカー"],...Object.entries(M).map(([k,v])=>[k,v[0]])].map(m=>`<button data-m="${m[0]}">${esc(m[1])}</button>`).join("");
 $("ml").innerHTML=Object.values(M).map(v=>`<li>${v[2]?"★ ":""}<a href="${esc(v[1])}" target="_blank" rel="noopener">${esc(v[0])}</a></li>`).join("");
-const card=d=>`<a class="card" href="${esc(d.u)}" target="_blank" rel="noopener"><div class="ph">${d.i?`<img src="${d.i}" alt="${esc(d.n)}" loading="lazy">`:"<span>写真なし</span>"}</div><div class="b"><span class="mk">${esc(M[d.m][0])}${d.l?`<span class="lf">${esc(d.l)}</span>`:""}</span><span class="nm">${esc(d.n)}</span><span class="dm">${esc(d.s)}</span>${d.x?`<span class="x">${esc(d.x)}</span>`:""}<span class="go">製品ページを開く ↗</span></div></a>`;
+const card=d=>`<a class="card" href="${esc(d.u)}" target="_blank" rel="noopener"><div class="ph">${d.i?`<img src="${esc(d.i)}" alt="${esc(d.n)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'写真を読み込めません'}))">`:"<span>写真なし</span>"}</div><div class="b"><span class="mk">${esc(M[d.m][0])}${d.l?`<span class="lf">${esc(d.l)}</span>`:""}</span><span class="nm">${esc(d.n)}</span><span class="dm">${esc(d.s)}</span>${d.x?`<span class="x">${esc(d.x)}</span>`:""}<span class="go">製品ページを開く ↗</span></div></a>`;
 const row=d=>`<tr><td data-l="写真">${d.i?`<img src="${d.i}" alt="" loading="lazy">`:""}</td><td data-l="メーカー">${esc(M[d.m][0])}</td><td data-l="製品">${esc(d.n)}</td><td data-l="昇降">${esc(d.l)}</td><td class="d" data-l="寸法">${esc(d.s)}</td><td data-l="備考">${esc(d.x)}</td><td data-l="リンク"><a href="${esc(d.u)}" target="_blank" rel="noopener">開く ↗</a></td></tr>`;
 const draw=()=>{
 for(const b of $("vw").children)b.setAttribute("aria-pressed",b.dataset.v===view);
@@ -99,6 +99,12 @@ $("vw").addEventListener("click",e=>{const b=e.target.closest("button");if(b){vi
 $("cats").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cat=b.dataset.c;draw()}});
 $("mks").addEventListener("click",e=>{const b=e.target.closest("button");if(b){mk=b.dataset.m;draw()}});
 draw();
+fetch("candidates.json",{cache:"no-store"}).then(r=>r.ok?r.json():[]).then(a=>{if(!Array.isArray(a)||!a.length)return;
+for(const x of a){if(!x||!x.n)continue;const m=x.m||"other";if(!M[m])M[m]=[x.maker||m,x.maker_url||"#",0];const c=x.c||"etc";if(!C.find(k=>k[0]===c))C.push([c,x.cname||c,""]);
+D.push({c,m,n:x.n,l:x.l||"",s:x.s||"",x:[x.by?`★${x.by}の候補`:"",x.x||""].filter(Boolean).join(" / "),i:x.img||"",u:x.u||"#"})}
+$("cats").innerHTML=[["all","すべて"],...C.map(c=>[c[0],c[1]])].map(c=>`<button data-c="${c[0]}">${esc(c[1])}</button>`).join("");
+$("mks").innerHTML=[["all","全メーカー"],...Object.entries(M).map(([k,v])=>[k,v[0]])].map(m=>`<button data-m="${m[0]}">${esc(m[1])}</button>`).join("");
+draw()}).catch(()=>{});
 }
 </script>
 </body>
