@@ -808,5 +808,123 @@
   "u": "https://www.amazon.co.jp/dp/B0DQGNZYT6",
   "by": "Claude",
   "img": "https://m.media-amazon.com/images/I/61GNPLoo5KL._AC_SL1500_.jpg"
+ },
+ {
+  "c": "pharm",
+  "cname": "薬局の棚・什器",
+  "m": "ikea",
+  "maker": "IKEA",
+  "n": "METOD 引き出しベースキャビネット(2扉/3段)",
+  "s": "幅60×奥行60×高さ80cm / 41,500円(扉込み・脚と台輪は別売)",
+  "x": "下段の基本形。天板を載せて分包機・ノートPC・作業台に。深い引き出しに箱の在庫",
+  "u": "https://www.ikea.com/jp/ja/p/metod-base-cab-with-2-fronts-3-drawers-white-maximera-veddinge-white-s19076472/",
+  "by": "Claude",
+  "img": "https://www.ikea.com/jp/ja/images/products/metod-base-cab-with-2-fronts-3-drawers-white-maximera-veddinge-white__0319662_pe515425_s5.jpg"
+ },
+ {
+  "c": "pharm",
+  "cname": "薬局の棚・什器",
+  "m": "ikea",
+  "maker": "IKEA",
+  "n": "METOD 浅型ベースキャビネット(引き出し+プルアウト棚)",
+  "s": "幅60×奥行41×高さ80cm / 16,800円〜",
+  "x": "奥行41cmの浅型。通路が狭い所や、錠剤の箱を奥に埋もれさせたくない所に",
+  "u": "https://www.ikea.com/jp/ja/p/metod-maximera-base-cab-w-pull-out-shelf-drawer-white-vallstena-white-s59506719/",
+  "by": "Claude",
+  "img": "https://www.ikea.com/jp/ja/images/products/metod-maximera-base-cab-w-pull-out-shelf-drawer-white-vallstena-white__1173477_pe894246_s5.jpg"
+ },
+ {
+  "c": "pharm",
+  "cname": "薬局の棚・什器",
+  "m": "ikea",
+  "maker": "IKEA",
+  "n": "METOD 吊戸棚(ウォールキャビネット)",
+  "s": "幅60×奥行37×高さ80cm / 5,500円(本体のみ・扉と蝶番は別売)",
+  "x": "上段用。扉なしでオープン棚にもできる。奥行37cmは錠剤シートには深めなので仕切りケースと組み合わせる",
+  "u": "https://www.ikea.com/jp/ja/p/metod-wall-cabinet-white-40273055/",
+  "by": "Claude",
+  "img": "https://www.ikea.com/jp/ja/images/products/metod-wall-cabinet-white__0156838_pe314888_s5.jpg"
+ },
+ {
+  "c": "pharm",
+  "cname": "薬局の棚・什器",
+  "m": "nitori",
+  "maker": "ニトリ",
+  "n": "キッチンボード レジューム 120(上:扉/下:引き出し)",
+  "s": "幅120×奥行51×高さ201cm / 5年保証",
+  "x": "上下一体の既製品。置くだけで完成するが、天板の高さと奥行きは選べない",
+  "u": "https://www.nitori-net.jp/ec/product/4714406-4714466s/",
+  "by": "Claude",
+  "img": "https://www.nitori-net.jp/ecstatic/image/product/4714406-4714466/4714406-471446601.jpg?ts=20260105080048896"
+ },
+ {
+  "c": "pharm",
+  "cname": "薬局の棚・什器",
+  "m": "nitori",
+  "maker": "ニトリ",
+  "n": "キッチンボード エトナ 120KB",
+  "s": "幅120×奥行42×高さ181cm / 約85kg / 5年保証",
+  "x": "奥行42cmの薄型。スライドテーブル付きで、分包機などの機械を引き出して使える",
+  "u": "https://www.nitori-net.jp/ec/product/4724300/",
+  "by": "Claude",
+  "img": "https://www.nitori-net.jp/ecstatic/image/product/4724300/472430001.jpg?ts=20230612072626592"
+ },
+ {
+  "c": "pharm",
+  "cname": "薬局の棚・什器",
+  "m": "navis",
+  "maker": "ナビス(アズワン)",
+  "n": "セレクトナビユニット 両開き扉 OD-9(鍵付き)",
+  "s": "幅900×奥行450×高さ1050mm / 税込42,878円",
+  "x": "鍵付きのスチール保管庫。向精神薬など鍵をかける薬の置き場に(麻薬金庫にはならない)",
+  "u": "https://www.monotaro.com/g/01580506/",
+  "by": "Claude"
+ },
+ {
+  "c": "pharm",
+  "cname": "薬局の棚・什器",
+  "m": "navis",
+  "maker": "ナビス(アズワン)",
+  "n": "調剤ユニット スライドタイプ",
+  "s": "税込197,780円〜",
+  "x": "薬局専用品。前列のトレーがスライドして収納量が多い。遮光トレー・鍵付き扉。専用品の代表例",
+  "u": "https://www.monotaro.com/s/c-133920/",
+  "by": "Claude"
+ },
+ {
+  "c": "pharm",
+  "cname": "薬局の棚・什器",
+  "m": "ipros",
+  "maker": "簡易麻薬金庫(イプロス掲載)",
+  "n": "ケタミン対応 簡易麻薬金庫(大・小)",
+  "s": "大305×215×365mm・5.1kg / 小255×150×215mm・3.0kg / 1〜10万円",
+  "x": "動物病院のケタミン向け。底を床にネジ固定できる。麻薬は専用の固定された金庫が必要",
+  "u": "https://mono.ipros.com/product/detail/289307009/",
+  "by": "Claude",
+  "img": "https://image.mono.ipros.com/public/product/image/301/289307009/IPROS_10867905656684102000.jpg"
+ },
+ {
+  "c": "pharm",
+  "cname": "薬局の棚・什器",
+  "m": "phc",
+  "maker": "PHC",
+  "n": "スリム型 薬用保冷庫 MPR-N200SH",
+  "s": "幅460mm / 218L / 2〜14℃",
+  "x": "細身の薬用冷蔵庫。家庭用より温度ムラが少なく、記録機能つき",
+  "u": "https://www.phchd.com/jp/biomedical/preservation/pharmaceutical-refrigerators/mpr-n200sh",
+  "by": "Claude",
+  "img": "https://www.phchd.com/jp/-/media/biomedical/commons/Products/preservation/refrigerator/mpr-n200sh/01_main_pc.png?rev=0a5dad6428e840fea29def8685866cf7"
+ },
+ {
+  "c": "pharm",
+  "cname": "薬局の棚・什器",
+  "m": "ipros",
+  "maker": "薬品冷蔵庫(イプロス掲載)",
+  "n": "小型の薬品冷蔵庫(2〜8℃)",
+  "s": "幅495×奥行580×高さ660mm",
+  "x": "天板の下に入る小型。棚2枚とかご付き、警報つき",
+  "u": "https://mono.ipros.com/product/detail/2000592438/",
+  "by": "Claude",
+  "img": "https://image.mono.ipros.com/public/product/image/081/2000592438/IPROS20665631851354467932.png"
  }
 ]
