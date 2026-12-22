@@ -19,7 +19,7 @@ a{color:var(--ac)}
 hr{border:0;border-top:1px solid var(--line);margin:24px 0}
 .back{font-size:14px}
 </style>
-<style>.fig{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}.fig img{width:100%;height:auto;display:block}</style><style>.rlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin:10px 0}.rlist a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--ink)}.rlist a b{color:var(--ac);font-size:17px}.rlist a span{display:block;color:var(--sub);font-size:13px}.empty{color:var(--sub);background:var(--card);border:1px dashed var(--line);border-radius:8px;padding:10px 14px}</style><style>.eq{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:8px 0 16px}.eqc{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--ink)}.eqc .ph{background:#fff;height:150px;display:flex;align-items:center;justify-content:center}.eqc .ph img{max-width:100%;max-height:150px;object-fit:contain}.eqc .ph span{color:#888;font-size:13px}.eqc .b{padding:8px 10px;font-size:13px;line-height:1.5}.eqc .b span{display:block;color:var(--sub)}.eqc .b b{display:block;font-size:15px}.eqc .x{margin-top:4px}</style></head>
+<style>.fig{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}.fig img{width:100%;height:auto;display:block}</style><style>.rlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin:10px 0}.rlist a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--ink)}.rlist a b{color:var(--ac);font-size:17px}.rlist a span{display:block;color:var(--sub);font-size:13px}.empty{color:var(--sub);background:var(--card);border:1px dashed var(--line);border-radius:8px;padding:10px 14px}</style><style>.eq{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:8px 0 16px}.eqc{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--ink)}.eqc .ph{background:#fff;height:150px;display:flex;align-items:center;justify-content:center}.eqc .ph img{max-width:100%;max-height:150px;object-fit:contain}.eqc .ph span{color:#888;font-size:13px}.eqc .b{padding:8px 10px;font-size:13px;line-height:1.5}.eqc .b span{display:block;color:var(--sub)}.eqc .b b{display:block;font-size:15px}.eqc .x{margin-top:4px}.fold{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px;margin:12px 0}.fold summary{cursor:pointer;color:var(--ac);font-weight:bold}</style></head>
 <body><main><p class="back"><a href="../zumen.html">← 図面</a> / <a href="../">新病院の資料トップ</a></p>
 <h1>オペ室</h1>
 <p class="note">2階(<a href="../zumen.html">平面図で場所を見る</a>)</p>
@@ -38,6 +38,7 @@ hr{border:0;border-top:1px solid var(--line);margin:24px 0}
 <li>内視鏡</li>
 <li>ガス滅菌器</li>
 <li>オートクレーブ</li>
+<li>小型CT: <a href="https://rfsystemlab.com/product/vet/3DslideCT/index.html" target="_blank" rel="noopener">アールエフ 動物用X線CT スライドCT-V(製品ページ)</a>(<a href="#ct-rf">外形図と寸法はこのページの下</a>)</li>
 </ol>
 <h2>写真</h2>
 <p class="empty">まだありません。</p>
@@ -55,26 +56,12 @@ hr{border:0;border-top:1px solid var(--line);margin:24px 0}
 <ul>
 <li><span class="note">〔ガス滅菌器(EOG)は排気・換気の決まりがあるので、外へ排気できる専用コーナーが一般的〕</span></li>
 <li><span class="note">〔オートクレーブは熱・蒸気・給排水が要るので、オペ室の隣の「洗う・滅菌する場所」にまとめる案〕</span></li>
-<li><span class="note">〔麻酔器のエアーコンプレッサーの音と置き場所〕</span></li>
 <li><span class="note">〔レントゲン室を隣にして、オペ中にも使えるようにしたい(2026-11-22)〕</span></li>
 </ul>
-<h3>小型CT(将来入れたい。アールエフで検討中)</h3>
+<h3>小型CT(アールエフを置く。以下は2社比較の記録)</h3>
 <p class="note">オペ室の中にCTを置くスペースを取っておく方針(2026-12-11の打ち合わせ)。リガクとアールエフの2社を比べ、2026-12-17にリガクは見送りと決めた。</p>
 <p><b>リガクを見送った理由(2026-12-17 院長)</b>: 装置の方式がアールエフと同じで、選ぶメリットがない。重い(約600kg)。わずかな精度の違いのために、大きな価格差を払うのは割に合わない。</p>
-<h4>リガク 動物病院用3DマイクロX線CT StellaScan AX(見送り・比較の記録として残す)</h4>
-<ul>
-<li>本体: 幅980×奥行1,295×高さ1,535mm(モニター台を含めた幅1,550mm)。撮影テーブルを引き出すと奥行1,695mm</li>
-<li>重さ: 580kg</li>
-<li>電源: 家庭用100V、最大800W(AC100V 15A・アースつきコンセント)</li>
-<li>撮影室の内径322mm、ベッドの耐荷重15kg(猫・小型犬・エキゾチックまで)</li>
-<li>本体の中に鉛が貼ってある自己遮蔽型なので、X線室は要らない</li>
-<li>製品ページ: <a href="https://rigaku.com/ja/products/imaging-ndt/biological-imaging/stellascan-ax" target="_blank" rel="noopener">リガク公式</a> / 図の出どころ: <a href="https://www.xrayscience.com/rigaku/StellaScan006.html" target="_blank" rel="noopener">X線サイエンス(販売店)</a></li>
-</ul>
-<div class="eq" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">
-<a class="eqc" href="../equipment-img/ct-rigaku-stellascan-ax-layout.jpg"><div class="ph" style="height:auto"><img src="../equipment-img/ct-rigaku-stellascan-ax-layout.jpg" alt="StellaScan AX 設置図" style="max-height:none"></div><div class="b"><b>設置図(7.5㎡・四畳半の設置例)</b><span>2,500×3,000mmの部屋。前に900mmの作業スペース</span></div></a>
-<a class="eqc" href="../equipment-img/ct-rigaku-stellascan-ax-size.jpg"><div class="ph" style="height:auto"><img src="../equipment-img/ct-rigaku-stellascan-ax-size.jpg" alt="StellaScan AX 装置寸法と重量" style="max-height:none"></div><div class="b"><b>装置寸法と重量</b><span>W980×D1,295×H1,535mm・580kg</span></div></a>
-</div>
-<h4>アールエフ 動物用X線CT スライドCT-V</h4>
+<h4 id="ct-rf">アールエフ 動物用X線CT スライドCT-V</h4>
 <ul>
 <li>本体: 幅1,030×奥行1,485×高さ1,465mm(スライドテーブルの可動範囲を含めた奥行が1,485mm)。メーカーは「畳半分で置けるCT」とうたっている</li>
 <li>重さ: 250kg</li>
@@ -89,12 +76,6 @@ hr{border:0;border-top:1px solid var(--line);margin:24px 0}
 <a class="eqc" href="../equipment-img/ct-rf-slidect-zumen2.jpg"><div class="ph" style="height:auto"><img src="../equipment-img/ct-rf-slidect-zumen2.jpg" alt="スライドCT-V 撮影範囲" style="max-height:none"></div><div class="b"><b>載せられる大きさと撮影範囲</b><span>幅360×奥行1,000×高さ300mm</span></div></a>
 </div>
 <p class="note">図の出どころ: アールエフ公式の製品ページ</p>
-<h4>2社の比べやすいところ</h4>
-<ul>
-<li>置く広さ: リガク 980×1,295mm(テーブルを引き出すと奥行1,695mm) / アールエフ 1,030×1,485mm</li>
-<li>重さ: リガク 580kg / アールエフ 250kg(床の補強と搬入の大変さが大きく違う)</li>
-<li>載せられる動物: リガク 撮影室の内径322mm・15kgまで / アールエフ 幅360×高さ300mm</li>
-</ul>
 <h4>設計で気をつけること(2026-12-11の打ち合わせ)</h4>
 <ul>
 <li>〔リガクを選んだ場合の話〕リガクは約600kgあるので床の補強が必須(アールエフは250kg)。柱が集まる角に置くのがよい。重さを分散する部材がメーカーにあるらしい</li>
@@ -102,6 +83,28 @@ hr{border:0;border-top:1px solid var(--line);margin:24px 0}
 <li>来週末にメーカー(梅田さん)と院長で打ち合わせ。図面を見てもらって搬入・床補強の案をもらう</li>
 <li>正式な設置図面は、アロー(森さん)かリガクから取り寄せて確認する</li>
 </ul>
+<details class="fold">
+<summary>リガク StellaScan AX の情報と2社の比較(見送り・記録として残す。押すと開きます)</summary>
+<h4>リガク 動物病院用3DマイクロX線CT StellaScan AX</h4>
+<ul>
+<li>本体: 幅980×奥行1,295×高さ1,535mm(モニター台を含めた幅1,550mm)。撮影テーブルを引き出すと奥行1,695mm</li>
+<li>重さ: 580kg</li>
+<li>電源: 家庭用100V、最大800W(AC100V 15A・アースつきコンセント)</li>
+<li>撮影室の内径322mm、ベッドの耐荷重15kg(猫・小型犬・エキゾチックまで)</li>
+<li>本体の中に鉛が貼ってある自己遮蔽型なので、X線室は要らない</li>
+<li>製品ページ: <a href="https://rigaku.com/ja/products/imaging-ndt/biological-imaging/stellascan-ax" target="_blank" rel="noopener">リガク公式</a> / 図の出どころ: <a href="https://www.xrayscience.com/rigaku/StellaScan006.html" target="_blank" rel="noopener">X線サイエンス(販売店)</a></li>
+</ul>
+<div class="eq" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">
+<a class="eqc" href="../equipment-img/ct-rigaku-stellascan-ax-layout.jpg"><div class="ph" style="height:auto"><img src="../equipment-img/ct-rigaku-stellascan-ax-layout.jpg" alt="StellaScan AX 設置図" style="max-height:none"></div><div class="b"><b>設置図(7.5㎡・四畳半の設置例)</b><span>2,500×3,000mmの部屋。前に900mmの作業スペース</span></div></a>
+<a class="eqc" href="../equipment-img/ct-rigaku-stellascan-ax-size.jpg"><div class="ph" style="height:auto"><img src="../equipment-img/ct-rigaku-stellascan-ax-size.jpg" alt="StellaScan AX 装置寸法と重量" style="max-height:none"></div><div class="b"><b>装置寸法と重量</b><span>W980×D1,295×H1,535mm・580kg</span></div></a>
+</div>
+<h4>2社の比べやすいところ</h4>
+<ul>
+<li>置く広さ: リガク 980×1,295mm(テーブルを引き出すと奥行1,695mm) / アールエフ 1,030×1,485mm</li>
+<li>重さ: リガク 580kg / アールエフ 250kg(床の補強と搬入の大変さが大きく違う)</li>
+<li>載せられる動物: リガク 撮影室の内径322mm・15kgまで / アールエフ 幅360×高さ300mm</li>
+</ul>
+</details>
 <h3>機材の候補(写真と寸法)</h3>
 <h4>手術台・処置台の候補(32件)</h4>
 <div class="eq">
